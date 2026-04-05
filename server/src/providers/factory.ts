@@ -14,8 +14,9 @@ import { OpenAIAdapter } from "./openaiAdapter";
 import type { LLMAdapter, ProviderName, ProviderInfo } from "./types";
 
 // Default models per provider
+// Using Haiku — cheapest Claude model, lowest token cost
 const DEFAULT_MODELS: Record<ProviderName, string> = {
-  anthropic: "claude-opus-4-6",
+  anthropic: "claude-haiku-4-5-20251001",
   openai: "gpt-4o",
 };
 
