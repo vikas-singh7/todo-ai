@@ -1,0 +1,20 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+server/dist/
+client/dist/
+
+# Database & secrets — NEVER commit these
+server/data/
+server/.env
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
